@@ -71,9 +71,11 @@ while True:
         removed = tracker.removeBy(value)
 
         if removed:
-            print("\nExpense(s) successfully removed!")
+            print("")
+            print("Expense(s) successfully removed!")
         else:
-            print("\nNo matching expense found.")
+            print("")
+            print("No matching expense found.")
 
     elif choice == "5":
         print("")
@@ -86,4 +88,5 @@ while True:
         break
 
     else:
-        print("\nInvalid choice. Please try again.")
+        print("")
+        print("Invalid choice. Please try again.")
